@@ -1,0 +1,14 @@
+# dia-log OpenShell Policy Addition
+#
+# NOTE: If you are using NemoClaw, this is handled automatically via
+# blueprint.yaml volumes + the /sandbox read_write policy already in place.
+# You only need this file for custom OpenShell setups.
+#
+# The container's /sandbox is already read_write in the default NemoClaw policy,
+# so /sandbox/.openclaw/workspace/dia-log-shared is writable without extra config.
+#
+# If your sandbox policy does NOT include /sandbox as read_write, add this:
+
+filesystem_policy:
+  read_write:
+    - /sandbox/.openclaw/workspace/dia-log-shared

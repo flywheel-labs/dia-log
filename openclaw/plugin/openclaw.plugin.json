@@ -1,0 +1,13 @@
+{
+  "name": "dia-log",
+  "version": "1.0.0",
+  "description": "Personal logging — monologues, captain's logs, and dialogues",
+  "entrypoint": "dist/index.js",
+  "commands": [
+    {
+      "name": "dia-log",
+      "description": "Open dia-log inside the sandbox",
+      "argumentHint": "<monologue|log|dialogue|topic|summarize|remind|preferences> [args]"
+    }
+  ]
+}

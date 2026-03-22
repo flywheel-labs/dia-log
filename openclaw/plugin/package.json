@@ -1,0 +1,13 @@
+{
+  "name": "dia-log-plugin",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin for dia-log — personal logging inside the NemoClaw sandbox",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
